@@ -1,0 +1,9 @@
+__pycache__/
+*.py[cod]
+.DS_Store
+
+# 本地运行产物
+before.json
+hits.json
+revised.md
+*.local.md
