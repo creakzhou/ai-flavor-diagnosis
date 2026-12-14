@@ -1,5 +1,11 @@
 ---
 name: ai-flavor-diagnosis
+version: 2.0.0
+author: creakzhou
+display_name: AI 味诊断与修复
+display_name_en: AI Flavor Diagnosis
+description_zh: 诊断文本的“AI 味”并按分布修复：先测句长 CV、词汇尾部、模板密度，再定位到句、分三档处置（可直接改／建议改／仅标记），改完复测并核对数字、引文、版本号是否还在。不是 AI 检测器，也不用于规避审查。
+description_en: "Diagnose AI-flavored prose by measured distributions, then locate every hit to the sentence and fix in three tiers: safe to change, needs a human call, review only. Re-measure and verify facts after editing. Not an AI detector, and not for evading screening."
 description: 诊断文本的“AI 味”并按分布修复：句长/burstiness、词汇尾部、话语模板、具体性与立场。先定编辑范围（原位/保结构/自由重排），再按三档处置（可直接改/建议改/仅标记）动手，改完复测与事实核对。用于改稿、风格体检、人机文本对比；不是 AI 检测器，不用于规避审查或伪造作者身份。
 ---
 
